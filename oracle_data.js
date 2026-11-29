@@ -1,58 +1,58 @@
 var oracleData = {
-  "time": "2026-11-28 21:32:32",
-  "issue": "2026332",
-  "code": "22,7,16,9,35,42,13",
-  "zodiac": "鸡,鼠,兔,狗,猴,牛,马",
-  "wave": "green,red,green,blue,red,blue,red",
-  "teSx": "马",
+  "time": "2026-11-29 21:32:32",
+  "issue": "2026333",
+  "code": "8,15,19,33,37,6,43",
+  "zodiac": "猪,龙,鼠,狗,马,牛,鼠",
+  "wave": "red,blue,red,green,blue,green,green",
+  "teSx": "鼠",
   "teWei": "3",
-  "nextIssue": "2026333",
+  "nextIssue": "2026334",
   "ninePool": [
     "兔",
     "鸡",
+    "羊",
     "虎",
     "猴",
     "狗",
-    "鼠",
-    "牛",
     "龙",
+    "牛",
     "猪"
   ],
   "sixPool": [
     "兔",
     "鸡",
+    "羊",
     "虎",
     "猴",
-    "狗",
-    "鼠"
+    "狗"
   ],
   "killZodiacs": [
-    "鸡",
-    "马"
+    "牛",
+    "鼠"
   ],
   "rangeZodiacs": [
     "兔",
     "鸡",
+    "羊",
     "虎",
     "猴",
     "狗",
-    "鼠",
-    "牛",
     "龙",
+    "牛",
     "猪"
   ],
   "numbers": [
     28,
     10,
+    12,
     29,
     11,
     9,
-    19,
     40,
     41,
     21,
-    31,
     22,
+    48,
     4
   ],
   "zodiacNumMap": {
@@ -65,6 +65,10 @@ var oracleData = {
       10,
       22
     ],
+    "羊": [
+      12,
+      48
+    ],
     "虎": [
       29,
       41
@@ -75,10 +79,6 @@ var oracleData = {
     "狗": [
       9,
       21
-    ],
-    "鼠": [
-      19,
-      31
     ]
   },
   "top7Tails": [
@@ -90,6 +90,6 @@ var oracleData = {
     4,
     5
   ],
-  "dynamicRate9": 78.0,
+  "dynamicRate9": 76.0,
   "dynamicRate6": 54.0
 };
