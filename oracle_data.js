@@ -90,6 +90,6 @@ var oracleData = {
     5,
     6
   ],
-  "dynamicRate9": 84.0,
+  "dynamicRate9": 86.0,
   "dynamicRate6": 68.0
 };
